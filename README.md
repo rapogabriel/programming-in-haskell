@@ -5,6 +5,10 @@ Study repository for the book *Programming in Haskell*, by Graham Hutton.
 - `exercises/`: exercises from the book
 - `projects/`: separate projects, for deeper study
 
+## Reading status
+
+Currently on chapter 1: *Introduction*.
+
 ## Requirements
 
 - [Docker](https://docs.docker.com/engine/install/)
